@@ -1,0 +1,72 @@
+[
+  {
+    "proposalId": "TP-1001",
+    "partnerName": "Aarav Mehta",
+    "partnerEmail": "aarav.mehta@example.com",
+    "destination": "Pokhara Lakeside Escape",
+    "proposalStatus": "awaiting_response",
+    "daysSinceLastContact": 4,
+    "followUpCount": 0,
+    "lastContactAt": "2026-12-26T09:00:00+05:45"
+  },
+  {
+    "proposalId": "TP-1002",
+    "partnerName": "Sofia Alvarez",
+    "partnerEmail": "sofia.alvarez@example.com",
+    "destination": "Kathmandu Heritage Tour",
+    "proposalStatus": "awaiting_response",
+    "daysSinceLastContact": 1,
+    "followUpCount": 0,
+    "lastContactAt": "2026-12-29T09:00:00+05:45"
+  },
+  {
+    "proposalId": "TP-1003",
+    "partnerName": "Daniel Okafor",
+    "partnerEmail": "daniel.okafor@example.com",
+    "destination": "Everest Base Camp Trek",
+    "proposalStatus": "awaiting_response",
+    "daysSinceLastContact": 4,
+    "followUpCount": 2,
+    "lastContactAt": "2026-12-26T09:00:00+05:45"
+  },
+  {
+    "proposalId": "TP-1004",
+    "partnerName": "Mei Lin",
+    "partnerEmail": "mei.lin@example.com",
+    "destination": "Chitwan Wildlife Safari",
+    "proposalStatus": "confirmed",
+    "daysSinceLastContact": 6,
+    "followUpCount": 1,
+    "lastContactAt": "2026-12-24T09:00:00+05:45"
+  },
+  {
+    "proposalId": "TP-1005",
+    "partnerName": "Lucas Bennett",
+    "partnerEmail": "lucas.bennett@example.com",
+    "destination": "Annapurna Circuit Trek",
+    "proposalStatus": "cancelled",
+    "daysSinceLastContact": 5,
+    "followUpCount": 0,
+    "lastContactAt": "2026-12-25T09:00:00+05:45"
+  },
+  {
+    "proposalId": "TP-1006",
+    "partnerName": "Priya Nair",
+    "partnerEmail": "priya.nair@example.com",
+    "destination": "Lumbini Pilgrimage Tour",
+    "proposalStatus": "awaiting_response",
+    "daysSinceLastContact": 3,
+    "followUpCount": 1,
+    "lastContactAt": "2026-12-27T09:00:00+05:45"
+  },
+  {
+    "proposalId": "TP-1007",
+    "partnerName": "Noah Fischer",
+    "partnerEmail": "noah.fischer@example.com",
+    "destination": "Bhaktapur Cultural Day Tour",
+    "proposalStatus": "awaiting_response",
+    "daysSinceLastContact": 2,
+    "followUpCount": 1,
+    "lastContactAt": "2026-12-28T09:00:00+05:45"
+  }
+]

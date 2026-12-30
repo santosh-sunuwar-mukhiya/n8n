@@ -17,6 +17,7 @@ services:
 
     volumes:
       - n8n_data:/home/node/.n8n
+      - ./sample-data:/home/node/.n8n-files/sample-data:ro
 
 volumes:
   n8n_data:
